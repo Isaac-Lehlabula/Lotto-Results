@@ -1,0 +1,16 @@
+{
+  "name": "LuckyNumbersResults",
+  "short_name": "LuckyNumbers",
+  "description": "Check the latest Lotto, PowerBall, UK49s, and Daily Lotto results instantly.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#141824",
+  "icons": [
+    {
+      "src": "/apple-icon",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
